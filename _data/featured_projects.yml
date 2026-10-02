@@ -1,7 +1,7 @@
 - slug: 11_swarm
   title: SWARM
   label: Real-time monitoring / Research prototype
-  summary: A low-cost network of environmental nodes and a local ground station, shown through a seven-step walkthrough of a simulated response. The bench radio link is measured; fourteen nodes on a shared schedule are simulated.
+  summary: A low-cost network of environmental nodes along one industrial corridor, asking how node spacing and reporting interval set the error in locating a source within one radio channel's slot budget. The bench radio link is measured; localization is simulation only, and the public walkthrough shows an earlier design.
   methods: ESP-IDF · LoRa TDMA · FastAPI ground station · MapLibre
 - slug: 01_delta_robot
   label: Robotics / Course project & continued development

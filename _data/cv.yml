@@ -2,7 +2,7 @@ cv:
   name: Jesus Alexander Gomez Gomez
   label: Embedded and Robotics Engineer
   website: https://alexander-gomez.com
-  summary: "Embedded and robotics engineer with four years of embedded C and C++ across automotive and telecom: AUTOSAR diagnostics, embedded Linux telematics and safety-critical firmware on a multi-core SoC. Since 2023, creator of [SWARM](/swarm/), a low-cost real-time monitoring network with a bench-measured radio link and a fourteen-node response recorded in simulation. Seeking a research master's in real-time monitoring systems. I say what is measured, what is simulated, and what is still a target."
+  summary: "Embedded and robotics engineer with four years of embedded C and C++ across automotive and telecom: AUTOSAR diagnostics, embedded Linux telematics and safety-critical firmware on a multi-core SoC. Since 2023, creator of [SWARM](/swarm/), a low-cost real-time monitoring network that asks how node spacing and reporting interval along one industrial corridor set the error in locating a source; the radio link is measured on the bench and localization is simulation only. Seeking a research master's in real-time monitoring systems. I say what is measured, what is simulated, and what is still a target."
 
   # Not printed by _layouts/cv.liquid; kept as a record of the profile handles.
   social_networks:
@@ -36,7 +36,7 @@ cv:
         end_date: 2026-02
         summary: A deliberate period of robotics and sensing work, building toward a research master's.
         highlights:
-          - "[SWARM](/swarm/): node firmware, ground-station estimator, browser dashboard and the recorded fourteen-node simulation."
+          - "[SWARM](/swarm/): node firmware, ground-station estimator, browser dashboard and the recorded fourteen-node simulation of an earlier design."
           - Delta robot from the RWTH summer school, continued in ROS 2 Jazzy with an [interactive browser simulator](/projects/01_delta_robot/sim/), with Armando Rodríguez.
           - "[yahboomcar-ros2](https://github.com/alexandergmzx/yahboomcar-ros2): mobile-robot SLAM stack on slam_toolbox, validated in simulation with measured gates; physical SLAM not delivered."
           - "[fish_brain](https://github.com/alexandergmzx/fish_brain): animatronic Big Mouth Billy Bass driven from a Python host over serial to an Arduino UNO R4, with text-to-speech."
@@ -124,11 +124,12 @@ cv:
     Projects:
       - name: SWARM, a low-cost real-time monitoring network
         url: /swarm/
-        summary: 2023 to present. Low-cost nodes on a shared radio schedule and a local ground station that estimates a source and directs where the next nodes go.
+        summary: "2023 to present. Low-cost nodes along one industrial corridor on a shared radio schedule, asking how the error in locating a source and the coverage of its emission-rate interval depend on node spacing and reporting interval within one radio channel's slot budget."
         highlights:
+          - "Design: fixed nodes on mains power, campaign nodes that log on board, a likelihood consensus between nodes at the end of each round, and a station that is gateway, archive and audit replica. Reception between nodes, on-board logging and the consensus are not built yet."
           - "Measured: bench radio link, 10/10 link-test frames from each of two boards at desk range (3 September 2026)."
-          - "Implemented: frame decoding, storage, provisional source estimation and the browser dashboard."
-          - "Simulated: a fourteen-node response, recorded. The 50 m localization and four-hour autonomy figures remain targets."
+          - "Implemented: node firmware and the ground station (frame decoding, storage, provisional source estimation, browser dashboard). No sensor has run on a node yet."
+          - "Simulated: localization is simulation only. The corridor study is pre-registered and its first slice has runs pending verification. The public walkthrough shows an earlier design, whose own evaluation found computed placement no better than a spread layout."
           - Seeking research supervision on the monitoring layer.
 
       - name: Parcel-sortation robot fleet
