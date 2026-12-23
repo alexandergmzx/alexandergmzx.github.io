@@ -67,7 +67,7 @@ an LLM for every change. Every section starts with the **file you edit**, then a
 ### Start the dev server
 
 ```bash
-bundle exec jekyll serve --host 0.0.0.0 --port 8080 --livereload
+bundle exec jekyll serve --host 127.0.0.1 --port 8080 --livereload
 ```
 
 Open `http://localhost:8080`. The `--livereload` flag rebuilds on file save.
@@ -743,14 +743,18 @@ from there.
 - **Photos.** The image picker converts to webp in the browser before committing, so
   a 4 MB phone photo lands as a few hundred KB in `assets/img/notes/`. HEIC is
   refused on purpose — browsers cannot display it.
+- **Photos from the laptop** skip that conversion, so they keep their GPS location. Run
+  `bin/check_photo_location.sh <files>` before committing them (it needs `exiftool`),
+  or run `pre-commit install` once to have every commit checked.
 - **One thing to do from the desktop.** Saving rewrites a note's front matter to the
   schema in `admin/config.yml`. A note using keys outside it — `_styles:` is the one
   that exists today — should be tended from the desktop, or it will lose them.
 
 #### If it ever misbehaves
 
-The CMS is pre-1.0 and its version is pinned in `admin/index.html` for that reason.
-Before bumping it, re-run this test, which is the one thing that must never regress:
+The CMS version is pinned in `admin/index.html`, next to an `integrity` hash of that
+exact file. Change both together: with the wrong hash the browser refuses to load the
+editor, and `/admin/` stays blank. After bumping it, re-run this test, which is the one thing that must never regress:
 
 > Make a throwaway note whose body has two stanzas each followed immediately by
 > `{: .poem}` (no blank line between), an `{% include youtube.liquid id="x" %}` line,
@@ -1077,9 +1081,12 @@ Wrap the relevant markdown in raw HTML if you need the class:
 
 ### Changing fonts
 
-Fonts are loaded in [`_includes/scripts.liquid`](_includes/scripts.liquid) — search
-for `fonts.googleapis.com`. Swap the Google Fonts URL, then update the
-`font-family` rules in `_sass/_typography.scss`.
+The fonts are served from this site, not from Google Fonts. The `@font-face` rules and
+the `--font-editorial` and `--font-sans` variables are at the top of
+[`_sass/_academic.scss`](_sass/_academic.scss). To change a font, add its file next to
+the current ones, then update both. The content policy in
+[`_includes/head.liquid`](_includes/head.liquid) lists the outside hosts that may serve
+scripts and must be extended before a script from a new host will run.
 
 ---
 
