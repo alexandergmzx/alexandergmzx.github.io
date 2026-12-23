@@ -8,3 +8,10 @@ repos:
       - id: end-of-file-fixer
       - id: check-yaml
       - id: check-added-large-files
+  - repo: local
+    hooks:
+      - id: photo-location
+        name: Check photos for location data
+        entry: bin/check_photo_location.sh
+        language: system
+        files: (?i)\.(jpe?g|png|webp|heic|tiff?|gif|mp4|mov)$

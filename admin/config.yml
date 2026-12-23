@@ -43,6 +43,8 @@ media_libraries:
         # image pipeline for the same reason.
         jpeg: { format: webp, quality: 85, width: 1920, height: 1920 }
         png: { format: webp, quality: 85, width: 1920, height: 1920 }
+        # A photo that is already webp is re-encoded too, which drops its location data.
+        webp: { format: webp, quality: 85, width: 1920, height: 1920 }
 
 slug:
   encoding: ascii # Jekyll is unhappy with unicode in post filenames
