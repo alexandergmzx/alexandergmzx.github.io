@@ -51,7 +51,7 @@ prose himself: agents may suggest structure or edits, never replacement text.
       story, or tell the site which is right.
 - [ ] Missing facts for the CV: exact title of the FreeRTOS course on Udemy
       (then add it under Certificates), and the start year of yahboomcar-ros2.
-- [ ] Fleet page (`_projects/12_parcel_sortation_fleet.md`): add an image and a
+- [ ] Sortation cell page (`_projects/12_parcel_sortation_fleet.md`): add an image and a
       repo link once the Isaac Sim simulation has something to show. It can join
       `_data/featured_projects.yml` only once it has an `img`.
 - [ ] `_design/academic-editorial/` (untracked mockup) still says

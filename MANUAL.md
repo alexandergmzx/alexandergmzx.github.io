@@ -311,7 +311,7 @@ Free-form markdown body. Show diagrams, code snippets, video embeds, etc.
 - Reference them as `img: assets/img/filename.jpg` (no leading slash).
 - Aim for ~1200×800 — al-folio auto-generates 480/800/1400 webp variants on build.
 - `img:` is optional: without it the card on `/projects/` renders text-only
-  (e.g. the parcel-sortation fleet). A project without `img` cannot go into
+  (e.g. the warehouse sortation cell). A project without `img` cannot go into
   `_data/featured_projects.yml`: the homepage row prints the image unconditionally.
 - Homepage rows and the portrait use the generated `-480.webp` copy, so the image must be a
   `.jpg`, `.png` or `.webp` in `assets/img/` with no extra dots in its file name.

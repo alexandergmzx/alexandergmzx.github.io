@@ -3,16 +3,14 @@ layout: course
 title: Python for DevOps
 description: Hands-on 12-week course covering Python tooling for automation, infrastructure, and CI/CD.
 permalink: /teaching/python-for-devops/
-status: active
+status: paused
 year: 2026
-term: Spring 2026 cohort
+term: First group taught in 2026
 location: Live online
-time: Thursdays, afternoons
 instructor: Alex Gomez (didakta.automato)
 cadence: Weekly
 sessions: 12
-price_summary: "$500 / seat — currently in delivery, next cohort opens July 2026"
-cta_label: Join the waitlist
+price_summary: "Paused. No date for the next group yet."
 schedule:
   - week: 1
     date: Week 1
@@ -68,12 +66,12 @@ A 12-week, hands-on course aimed at engineers who want to use Python as their
 day-to-day glue for automation, infrastructure, and CI/CD. Each session mixes
 short walkthroughs with live coding on a shared repository.
 
-**Format.** Thursday afternoons, live online, 90 minutes per session. Recordings
+**Format.** Live online, 90 minutes per session. Recordings
 and notebooks are shared with the cohort.
 
 **Who it's for.** Software, DevOps, and SRE engineers comfortable with the
 basics of Python who want to move from one-off scripts to maintainable tooling.
 
-The spring cohort is in progress. To be notified when the next cohort opens —
-or to ask about bringing the course to your team — use the booking link on the
-[teaching page](/teaching/).
+**The course is paused.** I taught a first group of three students in 2026, and
+there is no date for the next one yet. To ask about it, use the booking link on
+the [teaching page](/teaching/).

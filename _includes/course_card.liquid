@@ -6,6 +6,9 @@
   {% when 'upcoming' -%}
     {%- assign badge_class = 'badge bg-warning text-dark' -%}
     {%- assign badge_label = 'Upcoming' %}
+  {% when 'paused' -%}
+    {%- assign badge_class = 'badge bg-secondary' -%}
+    {%- assign badge_label = 'Paused' %}
   {% else -%}
     {%- assign badge_class = 'badge bg-secondary' -%}
     {%- assign badge_label = 'Archived' %}
@@ -39,7 +42,7 @@
 
       <div class="mt-auto pt-3">
         <a href="{{ course.url | relative_url }}" class="btn btn-sm btn-outline-primary">Details</a>
-        {% if site.calendly_url %}
+        {% if site.calendly_url and status != 'paused' %}
           <a
             href="{{ site.calendly_url }}"
             class="btn btn-sm btn-primary"

@@ -2,7 +2,7 @@ cv:
   name: Jesus Alexander Gomez Gomez
   label: Embedded and Robotics Engineer
   website: https://alexander-gomez.com
-  summary: "Embedded and robotics engineer with four years of embedded C and C++ across automotive and telecom: AUTOSAR diagnostics, embedded Linux telematics and safety-critical firmware on a multi-core SoC. Since 2023, creator of [SWARM](/swarm/), a low-cost real-time monitoring network that asks how node spacing and reporting interval along one industrial corridor set the error in locating a source; the radio link is measured on the bench and localization is simulation only. Seeking a research master's in real-time monitoring systems. I say what is measured, what is simulated, and what is still a target."
+  summary: "Embedded and robotics engineer with four years of embedded C and C++ across automotive and telecom: AUTOSAR diagnostics, embedded Linux telematics and safety-critical firmware on a multi-core SoC. Since 2023, creator of [SWARM](/swarm/), a low-cost real-time monitoring network that asks how node spacing and reporting interval along one industrial corridor set the error in locating a source; the radio link is measured on the bench and localization is simulation only. Seeking a research master's in multi-robot coordination and real-time monitoring. I say what is measured, what is simulated, and what is still a target."
 
   # Not printed by _layouts/cv.liquid; kept as a record of the profile handles.
   social_networks:
@@ -19,8 +19,8 @@ cv:
     # Experience always renders first; every other section renders in the order below.
     # An open-ended role needs the literal "end_date: Present" (a missing end_date prints nothing).
     Experience:
-      - company: DXC Technology
-        position: Embedded Software Developer
+      - company: Luxoft, a DXC Technology company
+        position: Regular Software Engineer
         location: Remote
         start_date: 2026-03
         end_date: Present
@@ -29,6 +29,7 @@ cv:
           - RTOS-based memory and inter-processor communication firmware on a heterogeneous multi-core SoC (TI TDA4) for an automotive ADAS program.
           - Python test automation for power-mode validation.
           - On-target debugging and bring-up on physical benches with Lauterbach Trace32.
+          - Flashing guides and validation runbooks adopted by the team.
 
       - company: Career break
         position: Professional development
@@ -44,7 +45,7 @@ cv:
 
       - company: Dextra Technologies, a Deloitte business
         position: Embedded Software Engineer II
-        location: Monterrey, Nuevo Leon, Mexico
+        location: Monterrey, Mexico
         start_date: 2022-01
         end_date: 2024-07
         summary: Embedded software for automotive clients, from AUTOSAR diagnostics on a production ECU to embedded Linux telematics.
@@ -57,7 +58,7 @@ cv:
 
       - company: Amdocs
         position: Software Developer
-        location: Zapopan, Jalisco, Mexico
+        location: Zapopan, Mexico
         start_date: 2021-01
         end_date: 2022-01
         summary: Backend telecom services for AT&amp;T Mexico in C, Python, Unix shell and Oracle SQL.
@@ -116,7 +117,6 @@ cv:
         start_date: 2014-08
         end_date: 2019-12
         highlights:
-          - President of SEIR (Sociedad de Estudiantes de Ingeniería en Robótica), August 2016 to June 2017.
           - "Selected projects, listed under Projects: rescue-zone detection robot (capstone), Mexican Sign Language recognition, inverse-kinematics quadruped."
           - Swimming, tai chi and singing.
 
@@ -140,9 +140,9 @@ cv:
           - "Not working yet: the phone does not charge while Linux runs, and the proximity sensor does not respond. GPS is not tested. No robot has been connected yet."
           - "Parts of the code were written with AI assistance. [Source and test records](https://github.com/alexandergmzx/moto-g7-river-linux)."
 
-      - name: Parcel-sortation robot fleet
+      - name: Heterogeneous warehouse sortation cell
         url: /projects/12_parcel_sortation_fleet/
-        summary: 2026 to present, design stage. Self-built tilt-tray robots on ESP32-S3 and micro-ROS with a central ROS 2 traffic controller. Design complete; simulation in progress; nothing measured yet.
+        summary: "2026 to present, master's research proposal at design stage. Tilt-tray robots, a delta robot, an industrial arm and conveyors, with an allocator that decides which machine handles each parcel. Simulation in Isaac Sim in progress; nothing measured yet."
 
       - name: Delta robot parallel manipulator
         url: /projects/01_delta_robot/
@@ -155,6 +155,9 @@ cv:
       - name: fish_brain, an animatronic Big Mouth Billy Bass
         url: https://github.com/alexandergmzx/fish_brain
         summary: October 2025 to present. Driven from a Python host over serial to an Arduino UNO R4, with text-to-speech; a next iteration on the Arduino UNO Q, with on-board loudspeaker and controls, is in progress.
+
+      - name: Fortune-telling Sorting Hat
+        summary: Animatronic hat with voice input, generated speech, a synchronized mouth and printed cards. Exhibited at Feria Maker 2026, Mexico City.
 
       - name: Rescue-zone detection robot (capstone)
         url: /projects/02_slam_rescue_robot/
@@ -181,19 +184,26 @@ cv:
           - "VGA pong (August to December 2015): two-player keyboard pong on an Altera DE2 FPGA in VHDL, with José Luis. [Source](https://github.com/alexandergmzx/vong)."
           - "Domótica para todos (from June 2014): where it started. Arduino programming and circuits, basic Android development and web programming, with the support of an experienced mechatronics engineer."
 
+    Leadership and teaching:
+      - bullet: "**Founder and President, Robotics Engineering Students' Society (SEIR)**, Tecnológico de Monterrey, August 2016 to June 2017. Founded it from the structure of the electronics engineering students' society (SEIEE), where I had been Secretary, so that it represented robotics students."
+      - bullet: "**Mini-Robotics Club**, Tecnológico de Monterrey, January 2015 to May 2016. Line-follower robots; 2nd place, Line Follower: Chase, Bogotron contest, May 2015."
+      - bullet: "**[Python for DevOps](/teaching/python-for-devops/)**, online course, 2026. Designed a 12-week syllabus and taught a first group of three students; currently paused."
+
     Skills:
       - name: Languages
-        keywords: [Embedded C, C++, Python, Bash]
+        keywords: [Embedded C, C++, Python, Bash, Java]
       - name: RTOS and platforms
         keywords: [SafeRTOS, FreeRTOS, Embedded Linux, Yocto]
       - name: Robotics
         keywords: [ROS 2, micro-ROS, SLAM, Isaac Sim, Webots]
+      - name: Estimation
+        keywords: [grid-based Bayesian source estimation, Kalman smoothing]
       - name: Automotive
         keywords: [Classic AUTOSAR, MISRA C, CAN, UDS diagnostics, Vector CANoe]
       - name: Hardware
         keywords: [Inter-process communication (IPC), multi-core SoC, TI TDA4, ESP32, STM32, Raspberry Pi]
       - name: Tools and testing
-        keywords: [Lauterbach Trace32, GDB, Jenkins, Bazel, Git, unit testing, HIL testing]
+        keywords: [Lauterbach Trace32, GDB, Jenkins, Bazel, Docker, Git, unit testing, HIL testing]
 
     Awards:
       - title: "EGEL Electronic Engineering (CENEVAL): Sobresaliente"
@@ -238,9 +248,9 @@ cv:
       - name: Spanish
         summary: Native
       - name: English
-        summary: Full professional proficiency (C1, IELTS Band 7.0)
+        summary: Full professional proficiency (C1, IELTS Academic 7.5, December 2026)
       - name: German
-        summary: Elementary (A2)
+        summary: Elementary (A2), studying toward B2
       - name: French
         summary: Elementary
 

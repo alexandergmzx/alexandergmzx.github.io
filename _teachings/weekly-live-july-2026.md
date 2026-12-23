@@ -1,28 +1,24 @@
 ---
 layout: course
-title: "Live Python Dev Course — July 2026 Cohort (2 months)"
-description: 2-month live weekly Python development course launching July 2026. $500/seat.
+title: "Live Python Dev Course (2 months)"
+description: 2-month live weekly Python development course.
 permalink: /teaching/weekly-live-july-2026/
-status: upcoming
+status: paused
 year: 2026
-term: Summer 2026 cohort
 location: Live online
-time: Weekly, day & time TBA
 instructor: Alex Gomez (didakta.automato)
 cadence: Weekly
-price_summary: "$500 / seat — group discounts available for 3+ seats"
-cta_label: Book a seat
+price_summary: "Paused. No start date yet."
 ---
 
-A 2-month live weekly Python development course launching **July 2026**. Each
-session is hands-on, focused on practical code you can apply the same week.
+A 2-month live weekly Python development course. Each session is hands-on,
+focused on practical code you can apply the same week.
 
-**Price.** $500/seat. Groups of 3 or more get 15% off.
+**This course is paused**, and there is no start date yet.
 
-**What to expect.** Live weekly sessions with exercises, a private cohort
-channel for questions between classes, and recorded replays.
+**What to expect.** Live weekly sessions with exercises, a private channel for
+questions between classes, and recorded replays.
 
-**Format.** Online, weekly, ~90 minutes per session. Full schedule and syllabus
-will be shared with enrolled students before the start date.
+**Format.** Online, weekly, ~90 minutes per session.
 
-Book a slot below to reserve your seat or ask a question about the course.
+To ask about it, use the booking link on the [teaching page](/teaching/).

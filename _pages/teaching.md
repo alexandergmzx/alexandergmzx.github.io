@@ -2,14 +2,14 @@
 layout: page
 permalink: /teaching/
 title: Teaching
-description: Live cohorts, 1:1 mentoring, and code review in Python and DevOps — delivered through didakta.automato.
+description: 1:1 mentoring and code review in Python and DevOps, through didakta.automato. The live courses are paused.
 nav: true
 nav_order: 2
 ---
 
 I run **didakta.automato**, a small teaching practice focused on Python for
-automation, DevOps, and infrastructure work. Pick a course, get a rough
-estimate for a custom engagement, or book a slot directly below.
+automation, DevOps, and infrastructure work. The live courses are paused for
+now. For mentoring or a code review, get a rough estimate or book a slot below.
 
 ## Courses
 

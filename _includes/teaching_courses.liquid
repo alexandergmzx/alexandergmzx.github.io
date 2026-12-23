@@ -1,4 +1,4 @@
-{%- assign status_order = 'active,upcoming,past' | split: ',' -%}
+{%- assign status_order = 'active,upcoming,paused,past' | split: ',' -%}
 {%- assign has_any = false -%}
 {%- for status in status_order -%}
   {%- assign group = site.teachings | where: 'status', status -%}
@@ -15,6 +15,8 @@
           {%- assign group_heading = 'In delivery' -%}
         {%- when 'upcoming' -%}
           {%- assign group_heading = 'Upcoming' -%}
+        {%- when 'paused' -%}
+          {%- assign group_heading = 'Paused' -%}
         {%- else -%}
           {%- assign group_heading = 'Past cohorts' -%}
       {%- endcase -%}

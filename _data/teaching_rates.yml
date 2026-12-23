@@ -21,18 +21,8 @@ services:
     rate: 30
     group_pricing: false
 
-  - id: python-devops-seat
-    label: "Python for DevOps — single seat (12 weeks)"
-    unit_label: "seats"
-    rate: 500
-    group_pricing: true
-
-  - id: Live-july-2026
-    label: "Live 2-month python dev course (July 2026 cohort)"
-    unit_label: "seats"
-    rate: 500
-    group_pricing: true
+  # The course seats ($500, group_pricing: true) were removed while the courses are paused.
 
 group_discount:
   threshold: 3 # 3+ seats
-  multiplier: 0.70 # 15% off
+  multiplier: 0.85 # 15% off
