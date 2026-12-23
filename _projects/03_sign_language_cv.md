@@ -2,7 +2,6 @@
 layout: page
 title: Mexican Sign Language recognition (OpenCV + Keras)
 description: Real-time recognition of the LSM hand-sign alphabet from a webcam
-img: assets/img/3.jpg
 importance: 3
 category: academic
 ---

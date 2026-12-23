@@ -6,7 +6,7 @@ layout: default
     <div class="intro-text">
       <p class="eyebrow">Embedded systems · Robotics</p>
       <h1 id="intro-title">{{ site.title }}</h1>
-      <p class="specialties">Real-time software &nbsp; / &nbsp; ROS 2 robotics &nbsp; / &nbsp; Embedded firmware</p>
+      <p class="specialties">Real-time software &nbsp; / &nbsp; ROS 2 robotics &nbsp; / &nbsp; Embedded firmware &nbsp; / &nbsp; Embedded Linux</p>
       {{ content }}
       <nav class="intro-links" aria-label="Background and projects">
         <a href="#selected-work">Selected work <span aria-hidden="true">↓</span></a
@@ -15,7 +15,13 @@ layout: default
     </div>
     <aside class="portrait-column" aria-label="Portrait and contact">
       <figure>
-        <img class="portrait" src="{{ page.profile.image | prepend: 'assets/img/' | relative_url }}" width="675" height="779" alt="Alexander Gomez" />
+        <img
+          class="portrait"
+          src="{{ page.profile.image | split: '.' | first | prepend: 'assets/img/' | append: '-480.webp' | relative_url }}"
+          width="675"
+          height="779"
+          alt="Alexander Gomez"
+        />
         <figcaption>Digital Systems &amp; Robotics<br />Tec de Monterrey</figcaption>
       </figure>
       <nav class="profile-links" aria-label="Profile links">
@@ -44,7 +50,8 @@ layout: default
       {% if project %}
         <article class="work-row">
           <div class="work-image">
-            <img src="{{ project.img | relative_url }}" alt="{{ project.title | escape }}" loading="lazy" width="174" height="130">
+            {%- assign work_image = project.img | split: '.' | first | append: '-480.webp' -%}
+            <img src="{{ work_image | relative_url }}" alt="{{ project.title | escape }}" loading="lazy" width="174" height="130">
           </div>
           <div class="work-body">
             <p class="eyebrow">{{ featured.label }}</p>

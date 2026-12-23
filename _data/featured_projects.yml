@@ -3,6 +3,11 @@
   label: Real-time monitoring / Research prototype
   summary: A low-cost network of environmental nodes along one industrial corridor, asking how node spacing and reporting interval set the error in locating a source within one radio channel's slot budget. The bench radio link is measured; localization is simulation only, and the public walkthrough shows an earlier design.
   methods: ESP-IDF · LoRa TDMA · FastAPI ground station · MapLibre
+- slug: 13_moto_g_linux
+  title: Liberating the Moto G
+  label: Embedded Linux / Work in progress
+  summary: Standard Linux on a 2019 Moto G7, so an old phone can become a robot computer. Cameras, microphones and the accelerometer work on one phone. It does not charge while Linux runs yet, and no robot is connected.
+  methods: Linux kernel · Device tree · Nura (formerly postmarketOS)
 - slug: 01_delta_robot
   label: Robotics / Course project & continued development
   summary: A three-degree-of-freedom parallel robot, explored through ROS 2, inverse kinematics, and an interactive browser simulator.

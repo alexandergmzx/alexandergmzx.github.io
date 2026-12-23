@@ -2,7 +2,6 @@
 layout: page
 title: Hostile-zone rescue robot with SLAM
 description: Mobile robot for detection of a closed environment using SLAM
-img: assets/img/2.jpg
 importance: 2
 category: academic
 ---

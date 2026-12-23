@@ -2,7 +2,6 @@
 layout: page
 title: "fish_brain: an animatronic Big Mouth Billy Bass that talks"
 description: Animatronic Big Mouth Billy Bass driven from a Python host over serial to an Arduino, with text-to-speech
-img: assets/img/8.jpg
 importance: 8
 category: personal
 github: https://github.com/alexandergmzx/fish_brain

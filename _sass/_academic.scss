@@ -89,6 +89,12 @@ a {
   text-underline-offset: 4px;
 }
 article > p a,
+article > ul a,
+article > ol a,
+.academic-home .body-copy a,
+.academic-home .update-list a,
+.academic-project .project-section a,
+.academic-project figcaption a,
 .about-biography a {
   text-decoration: underline;
 }
@@ -704,6 +710,93 @@ footer.sticky-bottom .container {
     color: var(--muted);
     font-size: 0.8rem;
   }
+  .project-section ul + p,
+  .project-section p + ul,
+  .project-section table + p,
+  .project-section figure + p {
+    margin-top: 1rem;
+  }
+  .status-table {
+    width: 100%;
+    margin-top: 1.4rem;
+    font-size: 0.82rem;
+    line-height: 1.65;
+    border-collapse: collapse;
+    th,
+    td {
+      padding: 10px 14px 10px 0;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+      font-size: inherit;
+      line-height: inherit;
+      font-weight: 400;
+    }
+    th[scope="row"] {
+      width: 24%;
+      font-weight: 500;
+    }
+    td:last-child,
+    th:last-child {
+      width: 22%;
+      padding-right: 0;
+    }
+    thead th {
+      color: var(--muted);
+      font-size: 0.72rem;
+    }
+    .status-group th {
+      width: auto;
+      padding-top: 24px;
+      font-family: var(--serif);
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+  }
+  .project-section strong {
+    font-weight: 600;
+  }
+  .plan-figure {
+    margin: 1.6rem 0;
+    figcaption {
+      font-size: 0.74rem;
+      color: var(--muted);
+      margin-top: 12px;
+    }
+  }
+  .plan-flow {
+    display: flex;
+    align-items: stretch;
+  }
+  .plan-box {
+    flex: 1 1 0;
+    padding: 14px;
+    border: 1px dashed var(--muted);
+    background: var(--surface);
+    font-size: 0.8rem;
+    line-height: 1.55;
+    strong,
+    span {
+      display: block;
+    }
+    span {
+      color: var(--muted);
+    }
+  }
+  .plan-link {
+    flex: 0 0 76px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    font-size: 0.68rem;
+    line-height: 1.4;
+    color: var(--muted);
+    &::after {
+      content: "→";
+      font-size: 1rem;
+    }
+  }
   @media (max-width: 800px) {
     .project-section {
       column-gap: 22px;
@@ -739,6 +832,26 @@ footer.sticky-bottom .container {
     }
     .project-actions {
       flex-direction: column;
+    }
+    .plan-flow {
+      flex-direction: column;
+    }
+    .plan-link {
+      flex-basis: auto;
+      padding: 8px 0;
+      &::after {
+        content: "↓";
+      }
+    }
+    .status-table {
+      font-size: 0.78rem;
+      th,
+      td {
+        padding-right: 9px;
+      }
+      th[scope="row"] {
+        width: 28%;
+      }
     }
   }
 }

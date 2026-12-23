@@ -1,0 +1,55 @@
+---
+layout: default
+---
+{% comment %}
+  Editorial project page. Front matter: title, heading (optional), eyebrow, lead,
+  facts (list of term/detail), figure (src, width, height, alt, caption),
+  actions (list of label/url). The page body holds the project-section blocks.
+{% endcomment %}
+<div class="academic-project">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">Home</a> &nbsp; / &nbsp; <a href="{{ '/projects/' | relative_url }}">Projects</a> &nbsp; / &nbsp;
+    {{ page.title }}
+  </nav>
+  <header class="project-heading">
+    <p class="eyebrow">{{ page.eyebrow }}</p>
+    <h1>{{ page.heading | default: page.title }}</h1>
+    <p class="lead">{{ page.lead }}</p>
+  </header>
+  {% if page.facts %}
+    <dl class="project-facts">
+      {% for fact in page.facts %}
+        <div>
+          <dt>{{ fact.term }}</dt>
+          <dd>{{ fact.detail }}</dd>
+        </div>
+      {% endfor %}
+    </dl>
+  {% endif %}
+  {% if page.figure %}
+    {% assign figure_base = page.figure.src | split: '.' | first %}
+    <figure class="project-figure">
+      <div class="figure-mat">
+        <img
+          src="{{ figure_base | append: '-800.webp' | relative_url }}"
+          width="{{ page.figure.width }}"
+          height="{{ page.figure.height }}"
+          alt="{{ page.figure.alt | escape }}"
+          data-zoomable
+        >
+      </div>
+      <figcaption><span class="eyebrow">Figure 01</span> &nbsp; {{ page.figure.caption | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>
+    </figure>
+  {% endif %}
+  {% if page.actions %}
+    <nav class="project-actions" aria-label="Project resources">
+      {% for action in page.actions %}
+        <a class="button{% if forloop.first %} primary{% endif %}" href="{{ action.url }}">
+          {{- action.label }}
+          <span aria-hidden="true">↗</span></a
+        >
+      {% endfor %}
+    </nav>
+  {% endif %}
+  {{ content }}
+</div>

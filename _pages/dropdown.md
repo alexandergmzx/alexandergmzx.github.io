@@ -9,10 +9,8 @@ children:
     permalink: /spectral/
   - title: Swarm
     permalink: /swarm/
-  - title: Bookshelf
-    permalink: /books/
+  - title: Moto G
+    permalink: /moto-g/
   - title: Vision & Venture
     permalink: /vision/
-  - title: Repositories
-    permalink: /repositories/
 ---

@@ -5,7 +5,7 @@ permalink: /projects/
 description: Embedded systems, robotics, and computer vision — from research to working systems.
 nav: true
 nav_order: 1
-display_categories: [academic, professional, personal]
+display_categories: [academic, personal, professional]
 ---
 
 <div class="project-index">

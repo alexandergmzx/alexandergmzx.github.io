@@ -38,7 +38,7 @@ I am a confident engineer, who looks for the best in every person and environmen
 | 2023 | Embedded Linux diploma, Universidad de Guadalajara; SWARM begins as a question about the air in Monterrey                |
 | 2024 | CentroGeo diploma in remote sensing; a career break for professional development begins                                  |
 | 2025 | RWTH Aachen summer school on ROS 2; delta robot with Armando Rodríguez, continued in ROS 2 Jazzy; fish_brain animatronic |
-| 2026 | DXC Technology; parcel-sortation fleet designed, simulation in progress; SWARM walkthrough published                     |
+| 2026 | DXC Technology; parcel-sortation fleet designed, simulation in progress; SWARM walkthrough published; Linux on a Moto G7 |
 | Now  | Applying to a research master's                                                                                          |
 
 ---

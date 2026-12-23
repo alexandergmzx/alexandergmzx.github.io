@@ -2,7 +2,6 @@
 layout: page
 title: Pomulator — Verizon Connect
 description: Embedded system to emulate car trips for high-level testing
-img: assets/img/5.jpg
 importance: 5
 category: professional
 ---

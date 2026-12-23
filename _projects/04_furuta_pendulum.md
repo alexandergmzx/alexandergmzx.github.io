@@ -2,7 +2,6 @@
 layout: page
 title: Furuta self-balancing pendulum
 description: PID-stabilized inverted pendulum on Arduino
-img: assets/img/4.jpg
 importance: 4
 category: academic
 ---

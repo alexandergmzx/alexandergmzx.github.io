@@ -23,6 +23,15 @@ understand, explore, and assess.
 The current implementation covers the Delta simulator and its dedicated page.
 Broader portfolio changes are a separate task.
 
+## Moto G page follow-ups (December 2026)
+
+- [ ] "Why" section (`_projects/13_moto_g_linux.md`): Alex expands the first paragraph in
+      their own words.
+- [ ] Replace the screenshot with a real photo of the phone, without clock, network names
+      or home details. Run `bin/check_photo_location.sh` on it first.
+- [ ] When charging works under Linux, update every place MANUAL.md lists for this page.
+- [ ] Real images for the older projects that lost their stock photos, if any exist.
+
 ## Profile alignment follow-ups (September 2026)
 
 Left open after the CV, homepage and Vision were aligned with the LinkedIn

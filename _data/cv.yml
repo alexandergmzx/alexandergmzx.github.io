@@ -132,6 +132,14 @@ cv:
           - "Simulated: localization is simulation only. The corridor study is pre-registered and its first slice has runs pending verification. The public walkthrough shows an earlier design, whose own evaluation found computed placement no better than a spread layout."
           - Seeking research supervision on the monitoring layer.
 
+      - name: Liberating the Moto G, Linux on a 2019 phone
+        url: /moto-g/
+        summary: "December 2026 to present. Moto G7 on Nura (formerly postmarketOS) with a self-built Linux 7.1 kernel, based on Val Packett's device tree. Aim: reuse old phones as robot computers."
+        highlights:
+          - "Working on one phone: three cameras (one at a time), three microphones, loudspeaker, accelerometer, light sensor, Wi-Fi, Bluetooth and USB host."
+          - "Not working yet: the phone does not charge while Linux runs, and the proximity sensor does not respond. GPS is not tested. No robot has been connected yet."
+          - "Parts of the code were written with AI assistance. [Source and test records](https://github.com/alexandergmzx/moto-g7-river-linux)."
+
       - name: Parcel-sortation robot fleet
         url: /projects/12_parcel_sortation_fleet/
         summary: 2026 to present, design stage. Self-built tilt-tray robots on ESP32-S3 and micro-ROS with a central ROS 2 traffic controller. Design complete; simulation in progress; nothing measured yet.

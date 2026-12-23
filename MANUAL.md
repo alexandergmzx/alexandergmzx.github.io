@@ -215,7 +215,7 @@ is `description:` in [`_config.yml`](_config.yml), because `about.md` has none.
 2. **Teaching** (`_pages/teaching.md`, `nav_order: 2`)
 3. **Garden** (`_pages/garden.md`, `nav_order: 3`) — the digital garden at `/garden/`
 4. **CV** (`_pages/cv.md`, `nav_order: 4`)
-5. **More ▾** (`_pages/dropdown.md`, `nav_order: 7`) — contains Spectral (`/spectral/`), Swarm (`/swarm/`), Bookshelf, Vision & Venture, Repositories. Those pages are `nav: false`; the dropdown's `children:` list is what puts them in the navbar.
+5. **More ▾** (`_pages/dropdown.md`, `nav_order: 7`) — contains Spectral (`/spectral/`), Swarm (`/swarm/`), Moto G (`/moto-g/`) and Vision & Venture. Bookshelf (`/books/`) and Repositories (`/repositories/`) still exist, but are left out of the menu while they have nothing to show. Those pages are `nav: false`; the dropdown's `children:` list is what puts them in the navbar.
 
 ### Show or hide a page in the navbar
 
@@ -313,6 +313,9 @@ Free-form markdown body. Show diagrams, code snippets, video embeds, etc.
 - `img:` is optional: without it the card on `/projects/` renders text-only
   (e.g. the parcel-sortation fleet). A project without `img` cannot go into
   `_data/featured_projects.yml`: the homepage row prints the image unconditionally.
+- Homepage rows and the portrait use the generated `-480.webp` copy, so the image must be a
+  `.jpg`, `.png` or `.webp` in `assets/img/` with no extra dots in its file name.
+- Do not use stock photos as project images. No image is better than a misleading one.
 
 ### Categories and ordering
 
@@ -320,7 +323,7 @@ The Projects page is split into category sections in this order:
 
 ```yaml
 # _pages/projects.md (front matter)
-display_categories: [academic, professional, personal]
+display_categories: [academic, personal, professional]
 ```
 
 To add a new category, add the string to that list AND tag at least one project
@@ -328,6 +331,24 @@ with that category. To remove a category, drop it from the list (any project
 files still using that category will be hidden until re-tagged or moved).
 
 Within each category, projects sort by `importance:` ascending.
+
+### Editorial project pages (`layout: project`)
+
+[`_layouts/project.liquid`](_layouts/project.liquid) builds the breadcrumbs, title, lead, facts, figure and
+buttons from the front matter. The body holds one `<section class="project-section">` per topic.
+[`_projects/13_moto_g_linux.md`](_projects/13_moto_g_linux.md) is the example to copy.
+
+**The Moto G page** (`/moto-g/`) repeats results from the
+[moto-g7-river-linux](https://github.com/alexandergmzx/moto-g7-river-linux) repository, which changes often. When
+a result changes there, update its table row (result, kernel, date and link) and look for the same claim in
+`_data/featured_projects.yml`, `_data/cv.yml`, `_pages/about.md` and `_pages/vision.md`. The charging limit is
+stated in all the summaries: change them together when charging works. The first paragraph of "Why" is
+Alex's own text; agents do not rewrite it.
+
+### Link previews
+
+Links shared in chats and social media show `og_image:` from [`_config.yml`](_config.yml), which is
+`assets/img/link-preview.png` (1200×630). A page can set its own `og_image:` in the front matter.
 
 ### The Spectral tab
 

@@ -2,7 +2,6 @@
 layout: page
 title: Body Control Module diagnostics — Continental
 description: Diagnostics modules in a car BCM real-time system
-img: assets/img/6.jpg
 importance: 6
 category: professional
 ---

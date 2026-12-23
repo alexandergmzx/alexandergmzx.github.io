@@ -2,7 +2,6 @@
 layout: page
 title: Bare-metal STM32 driver development
 description: Register-level GPIO, UART, and display drivers — no HAL
-img: assets/img/7.jpg
 importance: 7
 category: personal
 ---
