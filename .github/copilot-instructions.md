@@ -148,7 +148,7 @@ When making changes:
 1. **Prettier formatting (mandatory):**
 
 ```bash
-npm install --save-dev prettier @shopify/prettier-plugin-liquid
+npm ci
 npx prettier . --write
 ```
 
@@ -188,8 +188,7 @@ bundle exec jekyll build
 - **Problem:** Site loads but has no styling
 - **Cause:** Incorrect `url` and `baseurl` in `_config.yml`
 - **Fix:**
-  - Personal site: `url: https://username.github.io`, `baseurl:` (empty)
-  - Project site: `url: https://username.github.io`, `baseurl: /repo-name/`
+  - Keep `url: https://alexander-gomez.com` (the custom domain) and `baseurl:` empty
   - Clear browser cache (Ctrl+Shift+Del or private browsing)
 
 ### Prettier Formatting Failures

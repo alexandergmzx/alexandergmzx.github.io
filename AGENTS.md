@@ -1,6 +1,6 @@
 # Agent Guidelines for al-folio
 
-A simple, clean, and responsive Jekyll theme for academics.
+Alexander Gomez's personal site and portfolio, built with the al-folio Jekyll theme and served at https://alexander-gomez.com.
 
 ## Quick Links by Role
 
@@ -38,16 +38,14 @@ Before every commit, you **must** run these steps:
 
 1.  **Format Code:**
     ```bash
-    # (First time only)
-    npm install --save-dev prettier @shopify/prettier-plugin-liquid
     # Format all files
     npx prettier . --write
     ```
 2.  **Build Locally & Verify:**
 
     ```bash
-    # Rebuild the site
-    docker compose up --build
+    # Build and serve the site
+    docker compose up
 
     # Verify by visiting http://localhost:8080.
     # Check navigation, pages, images, and dark mode.
@@ -55,7 +53,7 @@ Before every commit, you **must** run these steps:
 
 ## CI Workflows: What Fails and Why
 
-These workflows emailed the owner with failures for months. Keep them green:
+Keep these workflows green. A failed run emails the owner:
 
 - **Prettier code formatter** (`.github/workflows/prettier.yml`) runs `npx prettier . --check` on every push to `main`. Any unformatted file in the push fails it. Before every commit, run `npm ci` once (the versions CI pins in `package-lock.json`), then `npx prettier . --write`. Confirm with `npx prettier . --check`, which must print "All matched files use Prettier code style!".
 - **Lighthouse Badger** (`.github/workflows/lighthouse-badger.yml`) is manual-only on purpose. It needs a `LIGHTHOUSE_BADGER_TOKEN` secret (a personal access token), which is not configured, so every automatic run failed at checkout. Its `URLS` and `REPO_BRANCH` still point at the al-folio template (`alshedivat.github.io/al-folio/`, branch `master`). A manual run fails until both are changed to this site and `main`. Do not uncomment `page_build:` or `schedule:` until the secret exists.
@@ -66,10 +64,9 @@ After a push, check the runs with `gh run list --limit 10`.
 
 ## Critical Configuration
 
-When modifying `_config.yml`, these **must be updated together**:
+When modifying `_config.yml`:
 
-- **Personal site:** `url: https://username.github.io` + `baseurl:` (empty)
-- **Project site:** `url: https://username.github.io` + `baseurl: /repo-name/`
+- **Site address:** keep `url: https://alexander-gomez.com` and `baseurl:` empty. Canonical tags, the feed and the sitemap are built from `url:`, and `alexandergmzx.github.io` only redirects to that domain.
 - **YAML errors:** Quote strings with special characters: `title: "My: Cool Site"`
 
 ## Development Workflow

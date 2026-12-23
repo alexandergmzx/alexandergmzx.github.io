@@ -493,10 +493,7 @@ Help users avoid these frequent errors:
 
 ### Configuration Mismatches
 
-- **`url` and `baseurl` not matching your site type**:
-  - Personal site: `url: https://username.github.io`, `baseurl:` (empty)
-  - Project site: `url: https://username.github.io`, `baseurl: /repo-name/`
-  - External domain: Set `url` to your actual domain
+- **Wrong `url` or `baseurl`**: keep `url: https://alexander-gomez.com` (the custom domain) and `baseurl:` empty
 - **Inconsistent settings in `_config.yml`** – If you change author name in one place, update it everywhere it appears
 
 ## Boundaries
@@ -533,8 +530,7 @@ Help users avoid these frequent errors:
 - Local preview with Docker runs on `http://localhost:8080`
 - The site auto-rebuilds locally when files change (may take a few seconds)
 - Always ensure `url` and `baseurl` are correctly set in `_config.yml` for deployment
-- For personal sites: `url: https://username.github.io` and `baseurl:` (empty)
-- For project sites: `url: https://username.github.io` and `baseurl: /repo-name/`
+- For this site, keep `url: https://alexander-gomez.com` (the custom domain) and `baseurl:` empty
 
 ## Quick Reference Map
 

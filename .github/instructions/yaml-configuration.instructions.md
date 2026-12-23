@@ -11,8 +11,7 @@ applyTo: "_config.yml,_data/**/*.yml"
 When modifying `_config.yml`, always update these in pairs:
 
 - **url** and **baseurl** must be consistent:
-  - Personal site: `url: https://username.github.io`, `baseurl:` (leave empty)
-  - Project site: `url: https://username.github.io`, `baseurl: /projectname/`
+  - This site: `url: https://alexander-gomez.com` (the custom domain), `baseurl:` (leave empty)
 - **title, first_name, last_name** – Site header and metadata
 - **description** – Used in RSS feeds and metadata
 - **lang** – Language code (e.g., "en", "fr")
