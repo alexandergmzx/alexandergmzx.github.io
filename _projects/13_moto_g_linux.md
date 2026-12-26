@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Liberating the Moto G
-description: Standard Linux on a 2019 Moto G7, so an old phone can become a robot computer. One phone runs it today; it does not charge under Linux yet.
+description: Standard Linux on a 2019 Moto G7, so an old phone can become a robot computer. One phone runs it today, and it can charge slowly from a PC.
 permalink: /moto-g/
 img: assets/img/moto_g7_phosh_card.png
 img_alt: The Phosh app grid on a Moto G7 running Nura
@@ -9,7 +9,7 @@ importance: 0 # first in the personal group
 category: personal
 github: https://github.com/alexandergmzx/moto-g7-river-linux
 eyebrow: Embedded Linux · Personal project
-lead: Standard Linux on a phone from 2019, so it can work again as a robot computer. One Moto G7 runs it today, on a kernel I build myself. It does not charge while Linux runs yet.
+lead: Standard Linux on a phone from 2019, so it can work again as a robot computer. One Moto G7 runs it today, on a kernel I build myself. It can charge from a PC USB port, slowly; wall chargers do not work under Linux yet.
 facts:
   - term: Context
     detail: Personal project, since December 2026
@@ -22,7 +22,7 @@ figure:
   width: 1080
   height: 2140
   alt: Phone screen showing the Phosh app grid, with a terminal window above it that lists the river29 kernel, three detected cameras and the motion, light and proximity sensors
-  caption: "The Moto G7 running Nura with the Phosh interface, on the river29 kernel, December 2026. The terminal lists the chips the system detects. The proximity sensor is listed too, but it does not respond yet. Screenshot from the [project repository](https://github.com/alexandergmzx/moto-g7-river-linux), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+  caption: "The Moto G7 running Nura with the Phosh interface, on the river29 kernel, December 2026. The terminal lists the chips the system detects. The proximity sensor is listed too; it did not respond on that kernel, and works since riverX15. Screenshot from the [project repository](https://github.com/alexandergmzx/moto-g7-river-linux), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
 actions:
   - label: Source code
     url: https://github.com/alexandergmzx/moto-g7-river-linux
@@ -48,7 +48,7 @@ Three facts behind that:
 <section class="project-section" aria-labelledby="today">
 <h2 id="today">What a robot<br />could use today</h2>
 <div>
-<p>Measured on one phone, in December 2026. Each result links to its record and names the kernel it was seen on. riverX12 is the one the phone uses every day.</p>
+<p>Measured on one phone, in December 2026. Each result links to its record and names the kernel it was seen on. The daily kernel is <a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/approvals/riverX18-daily.md#outcome">riverX18</a>, since 26 December.</p>
 <table class="status-table">
 <thead>
 <tr><th scope="col">Part</th><th scope="col">Result</th><th scope="col">Kernel, date</th></tr>
@@ -60,6 +60,7 @@ Three facts behind that:
 <tr><th scope="row">Loudspeaker</th><td>Plays, with the volume capped on purpose.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-12-river26-speaker.txt">river26, 12 Dec</a></td></tr>
 <tr><th scope="row">Accelerometer</th><td>Follows quarter turns of the phone.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-18-unplugged-and-handson.txt">river29, 18 Dec</a></td></tr>
 <tr><th scope="row">Light sensor</th><td>Reacts to room light and reads 0 in the dark.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-12-river-therm-and-light.txt">river28, 12 Dec</a></td></tr>
+<tr><th scope="row">Proximity</th><td>Sees a hand laid on the glass. A palm about 3 cm above it did not count as near.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/approvals/riverX15-daily.md#outcome">riverX15, 24 Dec</a></td></tr>
 <tr><th scope="row">Wi-Fi</th><td>Works.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/docs/release-riverX12.md#what-works">riverX12, 20 Dec</a></td></tr>
 <tr><th scope="row">Bluetooth</th><td>Headphone sound, and a keyboard that reconnects by itself.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-18-unplugged-and-handson.txt">river29, 18 Dec</a></td></tr>
 <tr><th scope="row">USB host</th><td>Flash drive, keyboard, mouse and wired network through a hub that the phone powers.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-18-unplugged-and-handson.txt">river29, 18 Dec</a></td></tr>
@@ -67,10 +68,9 @@ Three facts behind that:
 <tr><th scope="row">Gyroscope</th><td>Reads. Tested only with the phone at rest.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-11-river18-imu.txt">river18, 11 Dec</a></td></tr>
 <tr><th scope="row">Compass</th><td>Reads, not calibrated, so it gives no heading yet.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-12-river27.txt">river27, 12 Dec</a></td></tr>
 <tr><th scope="row">Battery level</th><td>Follows use. Not yet compared over a full charge.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/approvals/riverX12-daily.md#trial-period">riverX12, 21 Dec</a></td></tr>
+<tr><th scope="row">Charging</th><td>Charges by itself from a PC USB port, slowly (300 mA), and stops at about 75 %. Wall chargers do not work under Linux yet; for those, the phone restarts into Motorola's fastboot mode. riverX18 does not charge by itself yet.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/approvals/riverX15-charging.md#outcome">riverX15, 24 Dec</a></td></tr>
 <tr><th scope="row">Mobile data</th><td>LTE worked on Nura's own kernel: 20 of 20 pings, 1.65 MB/s. Not repeated on mine.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/device.md#what-works">Nura 7.1.3, 9 Dec</a></td></tr>
 <tr class="status-group"><th colspan="3" scope="colgroup">Open</th></tr>
-<tr><th scope="row">Charging</th><td>The battery does not charge while Linux runs. A cable can only power the phone. To charge, the phone restarts into Motorola's fastboot mode.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/docs/release-riverX12.md#read-this-first">riverX12, 20 Dec</a></td></tr>
-<tr><th scope="row">Proximity</th><td>Does not respond.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-18-unplugged-and-handson.txt">river29, 18 Dec</a></td></tr>
 <tr><th scope="row">GPS</th><td>Not tested.</td><td>None</td></tr>
 <tr><th scope="row">USB serial boards</th><td>Not tried. This is one way to connect a motor controller.</td><td>None</td></tr>
 </tbody>
@@ -84,7 +84,7 @@ Three facts behind that:
 <div>
 <ul>
 <li><strong>Done: one Moto G7.</strong> Linux starts, and the parts listed under Works can be used.</li>
-<li><strong>Now: charging under Linux.</strong> Short supervised pulses have put current into the battery. A charger that is safe to leave alone does not exist yet.</li>
+<li><strong>Now: better charging.</strong> Automatic charging from a PC works on riverX15. Next are the same on riverX18, the daily kernel, and wall chargers.</li>
 <li><strong>Planned: a second Moto G.</strong> The G7 Power and the G7 Play are the candidates, because they use the same Snapdragon 632 chip.</li>
 <li><strong>Planned: the robot computer.</strong> The phone runs Linux, the cameras and the sound. A microcontroller drives the motors.</li>
 </ul>
@@ -98,7 +98,7 @@ Three facts behind that:
 </div>
 <figcaption>Plan, not built.</figcaption>
 </figure>
-<p>The link between phone and microcontroller is still an open choice. Over USB the phone has powered the other side in every test so far. Taking power from a cable at the same time has not been tested. Nura has no ROS 2 packages of its own, so the likely way is a container, which I have not tested.</p>
+<p>The link between phone and microcontroller is still an open choice. With a USB device plugged in, the phone has powered it in every test so far. Charging the phone at the same time has not been tested. Nura has no ROS 2 packages of its own, so the likely way is a container, which I have not tested.</p>
 <p>Phones have driven robots before. <a href="https://arxiv.org/abs/2008.10631">OpenBot</a> (2020) puts one on a $50 robot body, and <a href="https://arxiv.org/abs/2610.08737">PhoneBot</a> (UCLA, 2026) walks a small humanoid with one; two of its four test phones are Moto G models. Both keep Android. What I am after is the same job on a standard, up-to-date Linux.</p>
 </div>
 </section>

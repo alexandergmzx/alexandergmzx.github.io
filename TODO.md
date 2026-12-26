@@ -29,7 +29,10 @@ Broader portfolio changes are a separate task.
       their own words.
 - [ ] Replace the screenshot with a real photo of the phone, without clock, network names
       or home details. Run `bin/check_photo_location.sh` on it first.
-- [ ] When charging works under Linux, update every place MANUAL.md lists for this page.
+- [x] Charging works from a PC port (riverX15, 24 December): page and summaries updated on
+      26 December.
+- [ ] When riverX18 charges by itself, or wall chargers work, update every place MANUAL.md
+      lists for this page.
 - [ ] Real images for the older projects that lost their stock photos, if any exist.
 
 ## Profile alignment follow-ups (September 2026)
