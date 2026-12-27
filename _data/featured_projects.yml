@@ -6,7 +6,7 @@
 - slug: 13_moto_g_linux
   title: Liberating the Moto G
   label: Embedded Linux / Alpha version
-  summary: Standard Linux on a 2019 Moto G7, so an old phone can become a robot computer. Cameras, microphones, motion sensing, calls and mobile data work on one phone. The kernel is out as an alpha version for people who can recover a phone; the download does not charge it. No robot is connected yet.
+  summary: Standard Linux for cheap old phones, so they stay useful and can become the brain of a robot with its own local AI. The Moto G7 kernel is out as an alpha version. Cameras, microphones, motion sensing, calls and mobile data work on my phone; the AI and the robot come next.
   methods: Linux kernel · Device tree · Nura (formerly postmarketOS)
 - slug: 01_delta_robot
   label: Robotics / Design & simulation

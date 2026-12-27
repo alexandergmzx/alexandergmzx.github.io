@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Liberating the Moto G
-description: Standard Linux on a 2019 Moto G7, so an old phone can become a robot computer. The kernel is out as an alpha version, tested on one phone.
+description: Standard Linux on a 2019 Moto G7, so an old phone can become a robot computer. The kernel is out as an alpha version.
 permalink: /moto-g/
 img: assets/img/moto_g7_phosh_card.png
 img_alt: The Phosh app grid on a Moto G7 running Nura
@@ -9,7 +9,7 @@ importance: 0 # first in the personal group
 category: personal
 github: https://github.com/alexandergmzx/moto-g7-river-linux
 eyebrow: Embedded Linux · Personal project
-lead: Standard Linux on a phone from 2019, so it can work again as a robot computer. My kernel for it is now out as an alpha version. On my Moto G7, calls and mobile data work, and it charges slowly from a PC; the download itself does not charge the phone.
+lead: Standard Linux on a phone from 2019, so it can work again as a robot computer. The goal is robots with their own local AI, and cheap old phones that stay useful. My Moto G7 kernel is now out as an alpha version.
 facts:
   - term: Context
     detail: Personal project, since December 2026
@@ -50,13 +50,14 @@ Three facts behind that:
 <section class="project-section" aria-labelledby="alpha">
 <h2 id="alpha">The alpha</h2>
 <div>
-<p>River X18, my daily kernel, is out as an <a href="https://github.com/alexandergmzx/moto-g7-river-linux/releases/tag/riverX18">alpha version</a> since 27 December 2026. The phone now does most of a phone's daily work under Linux. It was tested on one phone, an XT1962-4 with a replaced BOE screen. On a Moto G7 with another screen, touch may not work.</p>
+<p>A cheap phone from 2019 already has what a small robot needs: cameras, microphones, a speaker, motion sensors, Wi-Fi, LTE, a battery and a screen, in one pocket-size computer. Since 27 December 2026, the kernel that opens it up is out as an <a href="https://github.com/alexandergmzx/moto-g7-river-linux/releases/tag/riverX18">alpha version</a>, River X18.</p>
 <ul>
-<li><strong>Who it is for.</strong> People who can start a kernel from RAM, have a backup, and can bring back a phone that does not start. Not for a phone you depend on. Start it from RAM first. Flashing can make a phone unusable: never write the modem, calibration or boot-chain partitions.</li>
-<li><strong>What you get.</strong> The kernel image, device tree and modules, with the full source patch and configuration. It is not a ready boot image: you bring your own initramfs and boot configuration. Wi-Fi, calls, SMS and mobile data also need fixes on the Nura system, and sound in calls needs a sound profile. Both are in the repository, not in the download (<a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/fixes/README.md">fix list</a>).</li>
-<li><strong>The download does not charge the phone.</strong> Charge in Motorola's fastboot mode (<a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/docs/guides/river-fastboot-topup.md">guide</a>). The charging in the table below is my own setup, with limits for one phone and one battery. Do not copy it to another phone.</li>
+<li><strong>For robots with their own local AI.</strong> The goal is a robot that sees, listens and decides on the phone itself, without sending its camera and microphones to somebody's cloud. The senses work today. Running AI models on the phone is the next thing to try.</li>
+<li><strong>For the phones in the drawer.</strong> Millions of people buy phones in this price range, and the software stops long before the hardware does. Mine makes calls, sends messages, goes online and plays the radio on standard Linux.</li>
+<li><strong>For anyone who wants to learn, fix or build on it.</strong> The full kernel source patch, the configuration and the test records are public.</li>
 </ul>
-<p>Read <a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/docs/release-riverX18.md#read-this-before-you-try-it">the full list of limits</a> before you try it.</p>
+<p><strong>On the way:</strong> <a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/docs/research/river-mobian-port.md#first-start-2026-12-24">Mobian</a>, a Debian for phones, which already starts on mine from a microSD card, and a move to the latest kernel.</p>
+<p class="credit">Good to know about this first alpha: it is a kernel for developers to build on, not an installer yet. It was tested on one phone, an XT1962-4 with a replaced BOE screen; touch may not work with other screens. Wi-Fi, calls and mobile data also need the <a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/fixes/README.md">fixes in the repository</a>. The download does not charge the phone, so charge in <a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/docs/guides/river-fastboot-topup.md">Motorola's fastboot mode</a>, and do not copy my charging setup to another phone. Make a backup and read the <a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/docs/release-riverX18.md#read-this-before-you-try-it">notes before you try it</a>.</p>
 </div>
 </section>
 
@@ -102,12 +103,13 @@ Three facts behind that:
 <ul>
 <li><strong>Done: one Moto G7, and an alpha version of its kernel.</strong> Linux starts, and the parts listed under Works can be used.</li>
 <li><strong>Now: better charging.</strong> Automatic charging from a PC works on my phone with riverX18, through my own setup that is not in the alpha download. In a supervised charge on 27 December, the charger chip <a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/approvals/riverX18-ceiling.md#outcome-of-the-repeat-2026-12-27">held its voltage by itself</a> for 35 minutes. That is the base for the next step, a daily charge to about 95 %. Wall chargers are still open.</li>
+<li><strong>Next: Mobian and the latest kernel.</strong> Mobian already starts from a microSD card on my phone.</li>
 <li><strong>Planned: a second Moto G.</strong> The G7 Power and the G7 Play are the candidates, because they use the same Snapdragon 632 chip.</li>
-<li><strong>Planned: the robot computer.</strong> The phone runs Linux, the cameras and the sound. A microcontroller drives the motors.</li>
+<li><strong>Planned: the robot computer.</strong> The phone runs Linux, the cameras, the sound and local AI. A microcontroller drives the motors.</li>
 </ul>
 <figure class="plan-figure">
 <div class="plan-flow">
-<div class="plan-box"><strong>Moto G</strong><span>Linux, cameras, microphones, motion sensor</span></div>
+<div class="plan-box"><strong>Moto G</strong><span>Linux, local AI, cameras, microphones, motion sensor</span></div>
 <div class="plan-link"><span>USB or Wi-Fi</span></div>
 <div class="plan-box"><strong>Microcontroller</strong><span>Motor timing, safety stop</span></div>
 <div class="plan-link"><span>Wires</span></div>
