@@ -38,7 +38,7 @@ cv:
         summary: A deliberate period of robotics and sensing work, building toward a research master's.
         highlights:
           - "[SWARM](/swarm/): node firmware, ground-station estimator, browser dashboard and the recorded fourteen-node simulation of an earlier design."
-          - Delta robot from the RWTH summer school, continued in ROS 2 Jazzy with an [interactive browser simulator](/projects/01_delta_robot/sim/), with Armando Rodríguez.
+          - Delta robot, begun at the RWTH summer school with Armando Rodríguez and continued in ROS 2 with an [interactive browser simulator](/projects/01_delta_robot/sim/).
           - "[yahboomcar-ros2](https://github.com/alexandergmzx/yahboomcar-ros2): mobile-robot SLAM stack on slam_toolbox, validated in simulation with measured gates; physical SLAM not delivered."
           - "[fish_brain](https://github.com/alexandergmzx/fish_brain): animatronic Big Mouth Billy Bass driven from a Python host over serial to an Arduino UNO R4, with text-to-speech."
           - Coursework of the period (RWTH ROS Essentials summer school, CentroGeo remote-sensing diploma) is listed under Education.
@@ -76,7 +76,7 @@ cv:
         end_date: 2025-08
         highlights:
           - "28 July to 10 August 2025, two weeks in person: ROS and ROS 2, delta robot kinematics and control, Arduino programming, hardware/software integration."
-          - "Capstone: a three-DOF delta parallel manipulator with Armando Rodríguez, continued afterwards in ROS 2 Jazzy with an [interactive browser simulator](/projects/01_delta_robot/sim/)."
+          - "Capstone: a three-DOF delta parallel manipulator with Armando Rodríguez, continued afterwards as [a robot of my own design](/projects/01_delta_robot/)."
 
       - institution: CentroGeo (Centro de Investigación en Ciencias de Información Geoespacial)
         location: Online, Mexico City
@@ -146,7 +146,7 @@ cv:
 
       - name: Delta robot parallel manipulator
         url: /projects/01_delta_robot/
-        summary: "2025 to present, with Armando Rodríguez. Three-DOF parallel robot in ROS 2 Jazzy: kinematics, control and an [interactive browser simulator](/projects/01_delta_robot/sim/)."
+        summary: "2025 to present. Three-DOF parallel robot of my own design for 3D printing: CAD, ROS 2 Lyrical control, Arduino firmware and an [interactive browser simulator](/projects/01_delta_robot/sim/). Inverse kinematics with Armando Rodríguez. Designed and simulated, not built yet."
 
       - name: yahboomcar-ros2, mobile-robot SLAM stack
         url: https://github.com/alexandergmzx/yahboomcar-ros2

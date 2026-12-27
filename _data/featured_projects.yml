@@ -9,9 +9,9 @@
   summary: Standard Linux on a 2019 Moto G7, so an old phone can become a robot computer. Cameras, microphones and the accelerometer work on one phone. It charges slowly from a PC USB port on one of my kernels, not from wall chargers yet, and no robot is connected.
   methods: Linux kernel · Device tree · Nura (formerly postmarketOS)
 - slug: 01_delta_robot
-  label: Robotics / Course project & continued development
-  summary: A three-degree-of-freedom parallel robot, explored through ROS 2, inverse kinematics, and an interactive browser simulator.
-  methods: ROS 2 Jazzy · C++ · Python · Collaborative project
+  label: Robotics / Design & simulation
+  summary: A 3D-printable delta robot of my own design, with a gripper or a suction cup. It has ROS 2 control, Arduino firmware and an interactive browser simulator. It is designed and simulated, not built yet.
+  methods: FreeCAD · ROS 2 Lyrical · C++ · Arduino
 - slug: 10_super_spectral
   title: Super Spectral
   label: Embedded audio / Work in progress

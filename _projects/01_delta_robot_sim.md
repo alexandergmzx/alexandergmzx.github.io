@@ -2,7 +2,8 @@
 layout: page
 title: Delta robot.
 description: An interactive study in parallel motion.
-img: assets/img/Delta_robot.png
+img: assets/img/delta_robot_gripper.png
+img_alt: Render of the delta robot with its gripper above a small work surface
 permalink: /projects/01_delta_robot/sim/
 _styles: |
   .post-header { margin-bottom: 1.25rem; }
@@ -18,7 +19,7 @@ _styles: |
   @media (max-width: 575px) { .delta-sim-links { justify-content: flex-start; } }
 ---
 
-<p class="delta-sim-intro">Three coordinated motors position one moving platform. Choose a demonstration below to explore how a parallel robot moves, then open the advanced controls to try a path of your own. The simulation runs entirely in your browser.</p>
+<p class="delta-sim-intro">Three coordinated motors position one moving platform with a gripper or a suction cup. Choose a demonstration below to explore how a parallel robot moves, then open the advanced controls to try a path of your own. The simulation runs entirely in your browser.</p>
 
 <iframe
   id="delta-sim"
@@ -35,4 +36,4 @@ _styles: |
   <a href="{{ '/assets/delta_sim/index.html' | relative_url }}">Open full screen ↗</a>
 </nav>
 
-<p class="delta-sim-credit">Built on the <a href="https://github.com/alexandergmzx/Delta_ROS2">Delta ROS 2</a> project. The robot model is the CAD of the delta robot kit from the RWTH International Academy summer school <a href="https://www.academy.rwth-aachen.de/en/programs/short-courses/detail/summer-school-robot-operating-systems-essentials">Robot Operating Systems Essentials</a> (<a href="https://www.igmr.rwth-aachen.de/">IGMR, RWTH Aachen University</a>, 2025) — course material, all rights reserved, shown with attribution for a non-commercial portfolio (see the repository's <a href="https://github.com/alexandergmzx/Delta_ROS2/blob/main/NOTICE">NOTICE</a>). The inverse kinematics were written with <a href="https://github.com/armandorodb">Armando Rodriguez</a>; the browser simulator, trajectory engine, and dashboard are by Alexander Gomez.</p>
+<p class="delta-sim-credit">The model is my own robot design from the <a href="https://github.com/alexandergmzx/Delta_ROS2">Delta ROS 2</a> project. It is designed and simulated, but not built yet. Grip and suction are shown, not physically simulated. The inverse kinematics were written with <a href="https://github.com/armandorodb">Armando Rodriguez</a>. Robot model: CC BY-NC-SA 4.0. Code: MIT. See the <a href="https://github.com/alexandergmzx/Delta_ROS2/blob/main/NOTICE">NOTICE</a> for all credits.</p>
