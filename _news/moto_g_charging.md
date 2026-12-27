@@ -6,4 +6,4 @@ summary: "The [Moto G7](/moto-g/) now charges by itself under Linux, slowly and 
 related_posts: false
 ---
 
-The [Moto G7](/moto-g/) now charges by itself under Linux: 300 mA from a PC USB port, stopping at about 75 %, on the riverX15 kernel. Wall chargers do not work yet. Later the same day, riverX18, the daily kernel, got the same charging.
+The [Moto G7](/moto-g/) now charges by itself under Linux: 300 mA from a PC USB port, stopping at about 75 %, on the riverX15 kernel. Wall chargers do not work yet. Later the same day, my phone got the same charging on riverX18, the daily kernel. That setup is not part of the alpha download.

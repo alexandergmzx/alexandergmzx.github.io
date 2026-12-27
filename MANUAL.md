@@ -343,7 +343,8 @@ buttons from the front matter. The body holds one `<section class="project-secti
 a result changes there, update its table row (result, kernel, date and link) and look for the same claim in
 `_data/featured_projects.yml`, `_data/cv.yml`, `_pages/about.md` and `_pages/vision.md`. The charging limits
 (PC port only, up to about 75 %) are stated in the page's lead, table and roadmap, the homepage row and the CV
-entry: change them together. The first paragraph of "Why" is
+entry: change them together. The alpha
+release (riverX18) is named in the same places and in the page's "The alpha" section; update them at the next release. The first paragraph of "Why" is
 Alex's own text; agents do not rewrite it.
 
 ### Link previews
