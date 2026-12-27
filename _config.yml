@@ -320,7 +320,7 @@ display_categories: [tech, poetry, music, language, philosophy, misc]
 
 scholar:
   last_name: [Gomez]
-  first_name: [Alexander, Jesus Alexander, A.]
+  first_name: [Alexander, A.]
 
   style: apa
   locale: en

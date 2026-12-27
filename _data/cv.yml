@@ -1,5 +1,5 @@
 cv:
-  name: Jesus Alexander Gomez Gomez
+  name: Alexander Gomez
   label: Embedded and Robotics Engineer
   website: https://alexander-gomez.com
   summary: "Embedded and robotics engineer with four years of embedded C and C++ across automotive and telecom: AUTOSAR diagnostics, embedded Linux telematics and safety-critical firmware on a multi-core SoC. Since 2023, creator of [SWARM](/swarm/), a low-cost real-time monitoring network that asks how node spacing and reporting interval along one industrial corridor set the error in locating a source; the radio link is measured on the bench and localization is simulation only. Seeking a research master's in multi-robot coordination and real-time monitoring. I say what is measured, what is simulated, and what is still a target."

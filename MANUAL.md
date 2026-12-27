@@ -123,9 +123,9 @@ make it a URL forward at the registrar to `https://alexander-gomez.com/garden/`
 
 ```yaml
 title: Alexander Gomez # browser tab title and meta tags
-first_name: Jesus Alexander # used in citations / scholar matching
+first_name: Alexander # used in citations / scholar matching
 middle_name:
-last_name: Gomez Gomez # used in citations / scholar matching
+last_name: Gomez # used in citations / scholar matching
 navbar_logo: alx-gomez-logo.png # PNG/SVG in assets/img/ — shows instead of name in navbar
 icon: favicon_alx.png # PNG/SVG in assets/img/ — browser favicon
 ```
@@ -882,7 +882,7 @@ generated from it (see below). Keep the two in step by hand.
 
 ```yaml
 cv:
-  name: Jesus Alexander Gomez Gomez
+  name: Alexander Gomez
   label: Embedded and Robotics Engineer # "Professional Title" row
   website: https://alexander-gomez.com # "Website" row
   summary: "One paragraph; Markdown links work." # "Professional Summary" card
