@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Liberating the Moto G
-description: Standard Linux on a 2019 Moto G7, so an old phone can become a robot computer. One phone runs it today, and it can charge slowly from a PC.
+description: Standard Linux on a 2019 Moto G7, so an old phone can become a robot computer. One phone runs it today, with calls, mobile data and slow charging from a PC.
 permalink: /moto-g/
 img: assets/img/moto_g7_phosh_card.png
 img_alt: The Phosh app grid on a Moto G7 running Nura
@@ -9,7 +9,7 @@ importance: 0 # first in the personal group
 category: personal
 github: https://github.com/alexandergmzx/moto-g7-river-linux
 eyebrow: Embedded Linux · Personal project
-lead: Standard Linux on a phone from 2019, so it can work again as a robot computer. One Moto G7 runs it today, on a kernel I build myself. It can charge from a PC USB port, slowly; wall chargers do not work under Linux yet.
+lead: Standard Linux on a phone from 2019, so it can work again as a robot computer. One Moto G7 runs it today, on a kernel I build myself. Calls and mobile data work, and it charges slowly from a PC USB port; wall chargers do not work under Linux yet.
 facts:
   - term: Context
     detail: Personal project, since December 2026
@@ -58,20 +58,22 @@ Three facts behind that:
 <tr><th scope="row">Cameras</th><td>All three stream, one at a time, in a test tool. Main 1272 × 720 at 30 frames per second, front 3256 × 2448 at 25.7, depth 2584 × 1944 at 7.5 to 10. No autofocus.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-12-river26-cameras-night.txt">river26, 12 Dec</a></td></tr>
 <tr><th scope="row">Microphones</th><td>All three record.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-12-river25-mics.txt">river25, 12 Dec</a></td></tr>
 <tr><th scope="row">Loudspeaker</th><td>Plays, with the volume capped on purpose.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-12-river26-speaker.txt">river26, 12 Dec</a></td></tr>
-<tr><th scope="row">Accelerometer</th><td>Follows quarter turns of the phone.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-18-unplugged-and-handson.txt">river29, 18 Dec</a></td></tr>
+<tr><th scope="row">Accelerometer</th><td>The screen follows every quarter turn of the phone.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/approvals/riverX14.md#outcome">riverX14, 24 Dec</a></td></tr>
 <tr><th scope="row">Light sensor</th><td>Reacts to room light and reads 0 in the dark.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-12-river-therm-and-light.txt">river28, 12 Dec</a></td></tr>
 <tr><th scope="row">Proximity</th><td>Sees a hand laid on the glass. A palm about 3 cm above it did not count as near.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/approvals/riverX15-daily.md#outcome">riverX15, 24 Dec</a></td></tr>
 <tr><th scope="row">Wi-Fi</th><td>Works.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/docs/release-riverX12.md#what-works">riverX12, 20 Dec</a></td></tr>
+<tr><th scope="row">Mobile data</th><td>LTE: 10 of 10 pings, up to 1.87 MB/s.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/approvals/riverX18-outdoor.md#outcome">riverX18, 26 Dec</a></td></tr>
 <tr><th scope="row">Bluetooth</th><td>Headphone sound, and a keyboard that reconnects by itself.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-18-unplugged-and-handson.txt">river29, 18 Dec</a></td></tr>
+<tr><th scope="row">Phone calls, SMS</th><td>Calls in and out with sound in both directions, on the earpiece and a headset. Messages sent and received.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/approvals/riverX18-outdoor.md#outcome">riverX18, 26 Dec</a></td></tr>
+<tr><th scope="row">Internet calls</th><td>WhatsApp calls work both ways on the loudspeaker, with no echo at the other end.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/approvals/river-apps.md#whatsapp-calls-and-a-4-pole-headset-2026-12-27">riverX18, 27 Dec</a></td></tr>
 <tr><th scope="row">USB host</th><td>Flash drive, keyboard, mouse and wired network through a hub that the phone powers.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-18-unplugged-and-handson.txt">river29, 18 Dec</a></td></tr>
 <tr class="status-group"><th colspan="3" scope="colgroup">Partly</th></tr>
 <tr><th scope="row">Gyroscope</th><td>Reads. Tested only with the phone at rest.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-11-river18-imu.txt">river18, 11 Dec</a></td></tr>
 <tr><th scope="row">Compass</th><td>Reads, not calibrated, so it gives no heading yet.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/logs/2026-12-12-river27.txt">river27, 12 Dec</a></td></tr>
 <tr><th scope="row">Battery level</th><td>Follows use. Not yet compared over a full charge.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/approvals/riverX12-daily.md#trial-period">riverX12, 21 Dec</a></td></tr>
-<tr><th scope="row">Charging</th><td>Charges by itself from a PC USB port, slowly (300 mA), and stops at about 75 %. Wall chargers do not work under Linux yet; for those, the phone restarts into Motorola's fastboot mode. riverX18 does not charge by itself yet.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/approvals/riverX15-charging.md#outcome">riverX15, 24 Dec</a></td></tr>
-<tr><th scope="row">Mobile data</th><td>LTE worked on Nura's own kernel: 20 of 20 pings, 1.65 MB/s. Not repeated on mine.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/device.md#what-works">Nura 7.1.3, 9 Dec</a></td></tr>
+<tr><th scope="row">GPS</th><td>Finds its position: after 2 to 3.5 minutes at first, then in 18 and 25 seconds. Not yet tested under open sky.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/approvals/riverX18-outdoor.md#outcome">riverX18, 26 Dec</a></td></tr>
+<tr><th scope="row">Charging</th><td>Charges by itself from a PC USB port, slowly (300 mA), and stops at about 75 %. Wall chargers do not work under Linux yet; for those, the phone restarts into Motorola's fastboot mode.</td><td><a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/approvals/riverX18-charging.md#outcome">riverX18, 26 Dec</a></td></tr>
 <tr class="status-group"><th colspan="3" scope="colgroup">Open</th></tr>
-<tr><th scope="row">GPS</th><td>Not tested.</td><td>None</td></tr>
 <tr><th scope="row">USB serial boards</th><td>Not tried. This is one way to connect a motor controller.</td><td>None</td></tr>
 </tbody>
 </table>
@@ -84,7 +86,7 @@ Three facts behind that:
 <div>
 <ul>
 <li><strong>Done: one Moto G7.</strong> Linux starts, and the parts listed under Works can be used.</li>
-<li><strong>Now: better charging.</strong> Automatic charging from a PC works on riverX15. Next are the same on riverX18, the daily kernel, and wall chargers.</li>
+<li><strong>Now: better charging.</strong> Automatic charging from a PC works on riverX18, the daily kernel. In a supervised charge on 27 December, the charger chip <a href="https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/devices/river/approvals/riverX18-ceiling.md#outcome-of-the-repeat-2026-12-27">held its voltage by itself</a> for 35 minutes. That is the base for the next step, a daily charge to about 95 %. Wall chargers are still open.</li>
 <li><strong>Planned: a second Moto G.</strong> The G7 Power and the G7 Play are the candidates, because they use the same Snapdragon 632 chip.</li>
 <li><strong>Planned: the robot computer.</strong> The phone runs Linux, the cameras and the sound. A microcontroller drives the motors.</li>
 </ul>

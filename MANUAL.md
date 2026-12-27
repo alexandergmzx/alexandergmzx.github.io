@@ -342,7 +342,7 @@ buttons from the front matter. The body holds one `<section class="project-secti
 [moto-g7-river-linux](https://github.com/alexandergmzx/moto-g7-river-linux) repository, which changes often. When
 a result changes there, update its table row (result, kernel, date and link) and look for the same claim in
 `_data/featured_projects.yml`, `_data/cv.yml`, `_pages/about.md` and `_pages/vision.md`. The charging limits
-(PC port only, riverX15 only) are stated in the page's lead, table and roadmap, the homepage row and the CV
+(PC port only, up to about 75 %) are stated in the page's lead, table and roadmap, the homepage row and the CV
 entry: change them together. The first paragraph of "Why" is
 Alex's own text; agents do not rewrite it.
 

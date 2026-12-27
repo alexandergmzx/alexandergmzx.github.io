@@ -31,7 +31,7 @@ Broader portfolio changes are a separate task.
       or home details. Run `bin/check_photo_location.sh` on it first.
 - [x] Charging works from a PC port (riverX15, 24 December): page and summaries updated on
       26 December.
-- [ ] When riverX18 charges by itself, or wall chargers work, update every place MANUAL.md
+- [ ] When the daily charge goes to about 95 %, or wall chargers work, update every place MANUAL.md
       lists for this page.
 - [ ] Real images for the older projects that lost their stock photos, if any exist.
 

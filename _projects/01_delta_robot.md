@@ -101,15 +101,16 @@ actions:
   <h2 id="credits">Origin<br>&amp; credits</h2>
   <div>
     <p>
-      The project began in 2025 on the course robot of the
+      The project was inspired by the delta robot of the
       <a href="https://www.academy.rwth-aachen.de/en/programs/short-courses/detail/summer-school-robot-operating-systems-essentials"
         >Robot Operating Systems Essentials</a
       >
-      summer school at RWTH Aachen. My own design replaced that robot in December 2026.
+      summer school at RWTH Aachen, where it began in 2025. My own design replaced the course robot in December 2026.
     </p>
     <p>
       I wrote the inverse kinematics with <a href="https://github.com/armandorodb">Armando Rodriguez</a>, robotics engineer at Universidad de
-      Monterrey and my teammate on the course, who encouraged the project’s return in 2026.
+      Monterrey and my teammate on the course, who encouraged the project’s return in 2026. The code has changed a lot since, but his ideas remain
+      an important part of the project.
     </p>
     <p class="credit">
       Robot CAD and the 3D models made from it: CC BY-NC-SA 4.0. Code: MIT. The project’s
