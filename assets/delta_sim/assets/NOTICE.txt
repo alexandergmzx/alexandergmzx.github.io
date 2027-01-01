@@ -1,0 +1,4 @@
+Delta robot simulator — https://github.com/alexandergmzx/Delta_ROS2
+Robot model (delta_robot.glb): (c) 2026 Alexander Gomez, CC BY-NC-SA 4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Application code: (c) 2025-2026 Alexander Gomez, MIT.
