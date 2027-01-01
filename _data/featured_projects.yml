@@ -5,8 +5,8 @@
   methods: ESP-IDF · LoRa TDMA · FastAPI ground station · MapLibre
 - slug: 13_moto_g_linux
   title: Liberating the Moto G
-  label: Embedded Linux / Alpha version
-  summary: Standard Linux for cheap old phones, so they stay useful and can become the brain of a robot with its own local AI. The Moto G7 kernel is out as an alpha version. Cameras, microphones, motion sensing, calls and mobile data work on my phone; the AI and the robot come next.
+  label: Embedded Linux / Beta
+  summary: Standard Linux for cheap old phones, so they stay useful and can become the brain of a robot with its own local AI. It is now a beta on my Moto G7, a development phone. Cameras, microphones, motion sensing, calls and mobile data work on my phone; the AI and the robot come next.
   methods: Linux kernel · Device tree · Nura (formerly postmarketOS)
 - slug: 01_delta_robot
   label: Robotics / Design & simulation

@@ -31,8 +31,8 @@ Broader portfolio changes are a separate task.
       or home details. Run `bin/check_photo_location.sh` on it first.
 - [x] Charging works from a PC port (riverX15, 24 December): page and summaries updated on
       26 December.
-- [ ] When the daily charge goes to about 95 %, or wall chargers work, update every place MANUAL.md
-      lists for this page.
+- [x] Daily charge to about 92 % (28 December): page, homepage row and CV updated on 31 December.
+- [ ] When wall chargers work, update every place MANUAL.md lists for this page.
 - [ ] Real images for the older projects that lost their stock photos, if any exist.
 
 ## Profile alignment follow-ups (September 2026)

@@ -136,9 +136,9 @@ cv:
         url: /moto-g/
         summary: "December 2026 to present. Moto G7 on Nura (formerly postmarketOS) with a self-built Linux 7.1 kernel, based on Val Packett's device tree. Aim: reuse old phones as robot computers."
         highlights:
-          - "River X18, the kernel, [published as an alpha version](https://github.com/alexandergmzx/moto-g7-river-linux/releases/tag/riverX18) on 27 December 2026, with source patch and configuration. Tested on one phone."
-          - "Working on one phone: three cameras (one at a time), three microphones, loudspeaker, accelerometer, light and proximity sensors, Wi-Fi, Bluetooth, USB host, and phone calls, SMS and LTE data (riverX18 kernel, 26 December 2026)."
-          - "Partly working: automatic charging, slowly and from a PC USB port only, on the riverX18 kernel (26 December 2026), with a setup that is not in the alpha download; wall chargers do not work under Linux yet. GPS finds its position, but is not tested under open sky. No robot has been connected yet."
+          - "River X18, the kernel, [published as an alpha version](https://github.com/alexandergmzx/moto-g7-river-linux/releases/tag/riverX18) on 27 December 2026, with source patch and configuration. Followed by a [beta](https://github.com/alexandergmzx/moto-g7-river-linux/blob/main/docs/release-riverX18-beta.md) on 31 December 2026. Tested on one phone."
+          - "Working on one phone: three cameras (one at a time), three microphones, loudspeaker, accelerometer, light and proximity sensors, Wi-Fi, Bluetooth, USB host with debugging of an ESP32-S3 board, and phone calls, SMS and LTE data (December 2026, on self-built kernels up to riverX18)."
+          - "Partly working: automatic charging to about 92 % on the riverX18 kernel, slowly from a PC USB port (28 December 2026), with a setup that is not in the alpha download; it charges by itself from a USB-C wall charger at up to 2 A since 31 December 2026, tried with one charger. GPS finds its position, but is not tested under open sky. No robot has been connected yet."
           - "Parts of the code were written with AI assistance. [Source and test records](https://github.com/alexandergmzx/moto-g7-river-linux)."
 
       - name: Heterogeneous warehouse sortation cell
